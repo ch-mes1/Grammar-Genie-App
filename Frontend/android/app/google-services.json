@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "745540130303",
+    "project_id": "grammar-genie-ai",
+    "storage_bucket": "grammar-genie-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745540130303:android:e921326c4908a28d4d83ca",
+        "android_client_info": {
+          "package_name": "com.example.grammar_genie_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745540130303-8fsqmdnc1c60nluq10bp37dmkkpltrd1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.grammar_genie_app",
+            "certificate_hash": "68fbdf941674f9241b47e2ba32a58bf99862466a"
+          }
+        },
+        {
+          "client_id": "745540130303-g6rufje2rjp51kgbnrssm950np7u5b5s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.grammar_genie_app",
+            "certificate_hash": "5457bc860c803df3babeaa71b5a565a78ffb0787"
+          }
+        },
+        {
+          "client_id": "745540130303-g540f1ah8uu7a1l6s2rcbjcfqp38lhov.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMU0VI8Xas9eIOCFcaE43M3fd2SLWhKe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745540130303-g540f1ah8uu7a1l6s2rcbjcfqp38lhov.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "745540130303-4fcll56vfc0cagnl9cd8ki67jh4vbuqf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.grammarGenieApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,52 @@
+name: grammar_genie_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+  http: ^1.2.1
+  firebase_core: ^2.31.0
+  firebase_auth: ^4.19.4
+  google_sign_in: ^6.2.1
+  shared_preferences: ^2.2.3 
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  # flutter_launcher_icons has been removed
+  flutter_native_splash: ^2.4.0
+
+# Flutter-specific configurations
+flutter:
+  uses-material-design: true
+
+  # Declare the asset folder containing your logo.
+  assets:
+    - assets/images/
+    # The 'assets/icon' folder is no longer needed for the launcher icon
+    # but you can keep it if you use it for other things.
+
+# --- The flutter_launcher_icons configuration block has been completely removed ---
+
+
+# --- SPLASH SCREEN CONFIGURATION ---
+# We still need this to control the splash screen.
+flutter_native_splash:
+  color: "#081138" # Your logo's background color
+  image: "assets/images/logo.png"
+
+  android_12:
+    color: "#081138"
+    image: "assets/images/logo.png"
